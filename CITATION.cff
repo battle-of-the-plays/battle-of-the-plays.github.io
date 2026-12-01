@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use the Battle of the Plays cards, please cite them as below."
+type: dataset
+title: "Battle of the Plays. A Gamification Approach to Literary Network Analysis"
+abstract: >-
+  Card game with 32 cards, each showing the co-presence network of a European play
+  (from Greek antiquity to Beckett, 12 original languages) together with network values
+  (network size, diameter, density, clustering coefficient, average path length,
+  maximum degree). Network data from DraCor and ezlinavis; graphs laid out with Gephi.
+  The cards are released under CC0 and can be downloaded as a PDF for self-printing.
+authors:
+  - family-names: Fischer
+    given-names: Frank
+    orcid: "https://orcid.org/0000-0003-2419-6629"
+  - family-names: Schwindt
+    given-names: Mark
+    orcid: "https://orcid.org/0000-0002-4337-2467"
+license: CC0-1.0
+url: "https://battle-of-the-plays.github.io/"
+repository-code: "https://github.com/battle-of-the-plays/battle-of-the-plays.github.io"
+keywords:
+  - card game
+  - gamification
+  - network analysis
+  - drama
+  - literary studies
+  - DraCor
+preferred-citation:
+  type: generic
+  title: "Battle of the Plays. A Gamification Approach to Literary Network Analysis"
+  authors:
+    - family-names: Fischer
+      given-names: Frank
+      orcid: "https://orcid.org/0000-0003-2419-6629"
+    - family-names: Schwindt
+      given-names: Mark
+      orcid: "https://orcid.org/0000-0002-4337-2467"
+  year: 2024
+  medium: "card game (32+1 cards)"
+  publisher:
+    name: SUKULTUR
+    city: Berlin
+  isbn: "978-3-95566-182-3"
+  url: "https://battle-of-the-plays.github.io/"
